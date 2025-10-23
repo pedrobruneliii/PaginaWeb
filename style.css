@@ -1,0 +1,37 @@
+body {
+    background-color: green;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 20px;
+}
+#titulo-principal {
+    color:white;
+    font-size: 36px;
+    text-align: center;
+}
+h2, h3 {
+    color: white;
+    margin-top: 20px;
+}
+.poster {
+    display: block;
+    margin: 20px auto;
+    border: 3px solid black;
+    border-radius: 10px;
+    width: 250px;
+}
+a {
+    color: white;
+    text-decoration: none;
+}
+a:hover {
+    text-decoration: underline;
+}
+
+footer {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin-top: 30px;
+    border-radius: 8px;
+}
